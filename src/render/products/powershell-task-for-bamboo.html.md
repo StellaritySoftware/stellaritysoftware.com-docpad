@@ -33,6 +33,6 @@ screenshots: [
 * Run as a different user
 
 ##### Compatibility
-* Version 1.4.x => Bamboo 12.x (DC only)
+* Version 1.4.x => Bamboo 12.0-13.x (DC only)
 * Version 1.3.x => Bamboo 8.0-11.x (DC only)
 * Version 1.2.x => Bamboo 6.0-9.5
