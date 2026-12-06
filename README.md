@@ -3,6 +3,10 @@
 ## How to build
 
 ```
+node_modules/.bin/docpad generate --env static
+```
+
+```
 npm install
 npm run build
 ```
